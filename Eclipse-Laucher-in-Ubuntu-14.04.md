@@ -1,1 +1,0 @@
-Create Eclipse Laucher in Ubuntu 14.04
