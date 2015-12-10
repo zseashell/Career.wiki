@@ -1,5 +1,5 @@
 
-#  Eclipse 
+#  [Eclipse](http://www.eclipse.org/)
 [Eclipse Official Site](http://www.eclipse.org/)
 
 ## Contenst Assist Configuration
