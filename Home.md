@@ -8,7 +8,7 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 
 ## Hot Key
 
-* OpenType : Ctrl + Shift + T
+* OpenType: Ctrl + Shift + T
 
 * Refactor: Alt + Shift + T
 
