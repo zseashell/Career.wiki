@@ -17,7 +17,7 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 
 
 
-## Create Eclipse Shortcut Launcher (ubuntu 14.04)
+## Eclipse Launcher (ubuntu 14.04)
 Create a eclipse.desktop file under /usr/share/applications directory.
 
 *[Desktop Entry]  
