@@ -5,7 +5,7 @@
 Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 .abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVXYZ
 
-## Hot Key
+## ShortCut Key
 
 * Open Type: Ctrl + Shift + T
 * Open Resource: Ctrl + Shift + R
