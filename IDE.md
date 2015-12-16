@@ -8,10 +8,12 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 ## Hot Key
 
 * Open Type: Ctrl + Shift + T
-
 * Open Resource: Ctrl + Shift + R
 
 * Refactor: Alt + Shift + T
+
+* Duplicate Lines: Ctrl+Alt+Up(default) -> Ctrl+Alt+K
+* Copy Lines: Ctrl+Alt+Down(default) -> Ctrl+Alt+J
 
 
 
