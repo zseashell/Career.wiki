@@ -7,9 +7,13 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 
 ## Hot Key
 
-* OpenType: Ctrl + Shift + T
+* Open Type: Ctrl + Shift + T
+
+* Open Resource: Ctrl + Shift + R
 
 * Refactor: Alt + Shift + T
+
+
 
 ## Create Eclipse Shortcut Launcher in ubuntu 14.04
 Create a eclipse.desktop file under /usr/share/applications directory.
