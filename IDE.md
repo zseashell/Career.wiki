@@ -35,3 +35,8 @@ Name[en]=Eclipse*
 ## [Reference](http://www.vogella.com/tutorials/Eclipse/article.html)
 
  
+TODO:
+
+ECLIPSE SHORTCUT
+ECLIPSE DEBUG
+ECLIPSE static import
