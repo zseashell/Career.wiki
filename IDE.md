@@ -1,11 +1,11 @@
 
 #  [Eclipse](http://www.eclipse.org/)
 
-## Contenst Assist Configuration
+## Content Assist Configuration
 Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 .abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVXYZ
 
-## ShortCut Key
+## ShortCut Keys
 
 * Open Type: Ctrl + Shift + T
 * Open Resource: Ctrl + Shift + R
