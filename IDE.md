@@ -13,7 +13,12 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 * Refactor: Alt + Shift + T
 
 * Duplicate Lines: Ctrl+Alt+Up(default) -> Ctrl+Alt+K
-* Copy Lines: Ctrl+Alt+Down(default) -> Ctrl+Alt+J
+* Copy Lines: Ctrl+Alt+Down(default) -> Ctrl+Alt+J'
+
+#### Java Editing:
++ Format Code: Ctrl+Shift+F
++ Organize Imports: Ctrl+Shift+O 
++ List all methods: Ctrl+O
 
 
 
