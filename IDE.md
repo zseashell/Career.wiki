@@ -21,6 +21,10 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 + List all methods: Ctrl+O
 + Surround Code Block With...: Alt+Shift+Z
 
+#### Search
++ Search for word reference: Ctrl+Shift+G
++ General Search: Ctrl+H
+
 
 
 ## Eclipse Launcher (ubuntu 14.04)
