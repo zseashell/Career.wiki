@@ -19,6 +19,7 @@ Java -> Editor -> Content Assist -> Auto activation triggers for Java:
 + Format Code: Ctrl+Shift+F
 + Organize Imports: Ctrl+Shift+O 
 + List all methods: Ctrl+O
++ Surround Code Block With...: Alt+Shift+Z
 
 
 
@@ -42,6 +43,7 @@ Name[en]=Eclipse*
  
 TODO:
 
-ECLIPSE SHORTCUT
-ECLIPSE DEBUG
-ECLIPSE static import
+ECLIPSE SHORTCUT     
+ECLIPSE DEBUG     
+ECLIPSE static import     
+Customize perspective
